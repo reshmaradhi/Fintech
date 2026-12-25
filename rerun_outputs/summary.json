@@ -1,0 +1,735 @@
+{
+  "raw_shape": [
+    8564,
+    437
+  ],
+  "rows_per_year_raw": {
+    "2011": 1516,
+    "2014": 1686,
+    "2017": 1734,
+    "2021": 1483,
+    "2022": 176,
+    "2024": 1969
+  },
+  "missing_pct_raw": {
+    "year": 0.0,
+    "pop_adult": 7.99,
+    "regionwb24_hi": 7.99,
+    "incomegroupwb24": 7.99,
+    "group": 0.0,
+    "group2": 0.0,
+    "account_t_d": 1.05,
+    "mobileaccount_t_d": 70.64,
+    "borrow_any_t_d": 25.13,
+    "dig_acc": 83.94,
+    "fiaccount_t_d": 2.13
+  },
+  "missing_pct_by_year_raw": {
+    "2011": {
+      "account_t_d": 0.0,
+      "mobileaccount_t_d": 100.0,
+      "borrow_any_t_d": 100.0,
+      "dig_acc": 100.0
+    },
+    "2014": {
+      "account_t_d": 3.6,
+      "mobileaccount_t_d": 85.4,
+      "borrow_any_t_d": 1.3,
+      "dig_acc": 100.0
+    },
+    "2017": {
+      "account_t_d": 0.6,
+      "mobileaccount_t_d": 71.7,
+      "borrow_any_t_d": 1.3,
+      "dig_acc": 100.0
+    },
+    "2021": {
+      "account_t_d": 1.3,
+      "mobileaccount_t_d": 57.0,
+      "borrow_any_t_d": 1.5,
+      "dig_acc": 100.0
+    },
+    "2022": {
+      "account_t_d": 0.0,
+      "mobileaccount_t_d": 40.9,
+      "borrow_any_t_d": 0.0,
+      "dig_acc": 100.0
+    },
+    "2024": {
+      "account_t_d": 0.0,
+      "mobileaccount_t_d": 47.4,
+      "borrow_any_t_d": 28.9,
+      "dig_acc": 30.2
+    }
+  },
+  "index_availability_by_year": {
+    "2011": {
+      "rows (no aggregates)": 1384,
+      "4 components observed": 0,
+      "3 components (no dig_acc)": 0
+    },
+    "2014": {
+      "rows (no aggregates)": 1554,
+      "4 components observed": 0,
+      "3 components (no dig_acc)": 224
+    },
+    "2017": {
+      "rows (no aggregates)": 1602,
+      "4 components observed": 0,
+      "3 components (no dig_acc)": 458
+    },
+    "2021": {
+      "rows (no aggregates)": 1351,
+      "4 components observed": 0,
+      "3 components (no dig_acc)": 536
+    },
+    "2022": {
+      "rows (no aggregates)": 176,
+      "4 components observed": 0,
+      "3 components (no dig_acc)": 104
+    },
+    "2024": {
+      "rows (no aggregates)": 1813,
+      "4 components observed": 878,
+      "3 components (no dig_acc)": 878
+    }
+  },
+  "share_of_original_index_rows_with_imputed_component": 88.36992059785148,
+  "group_values": {
+    "gender": 1508,
+    "age_cat": 1508,
+    "education": 1506,
+    "laborforce": 1488,
+    "income": 1482,
+    "all": 771,
+    "urbanicity": 301
+  },
+  "group2_values": {
+    "all": 771,
+    "men": 754,
+    "women": 754,
+    "age 25+": 754,
+    "ages 15-24": 754,
+    "secondary edu or more": 753,
+    "prim edu or less": 753,
+    "out of laborforce": 744,
+    "in laborforce": 744,
+    "richest 60%": 741,
+    "poorest 40%": 741,
+    "urban": 151,
+    "rural": 150
+  },
+  "aggregate_rows": 684,
+  "aggregate_row_names": [
+    "Developing economies",
+    "East Asia & Pacific (excluding high income)",
+    "Europe & Central Asia (excluding high income)",
+    "High income",
+    "Latin America & Caribbean (excluding high income)",
+    "Low income",
+    "Lower middle income",
+    "Middle East & North Africa (excluding high income)",
+    "South Asia",
+    "Sub-Saharan Africa (excluding high income)",
+    "Upper middle income",
+    "world"
+  ],
+  "fiaccount_equals_account_pct": 57.957528036268194,
+  "region_codes": {
+    "0": "East Asia & Pacific (excluding high income)",
+    "1": "Europe & Central Asia (excluding high income)",
+    "2": "High income",
+    "3": "Latin America & Caribbean (excluding high income)",
+    "4": "Middle East & North Africa (excluding high income)",
+    "5": "South Asia (excluding high income)",
+    "6": "Sub-Saharan Africa (excluding high income)",
+    "7": "Unknown Region"
+  },
+  "income_codes": {
+    "0": "High income",
+    "1": "Low income",
+    "2": "Lower middle income",
+    "3": "Unknown Income Group",
+    "4": "Upper middle income"
+  },
+  "dig_acc_median_used_for_imputation": 0.452995537,
+  "setA_random_80_20_leaky": {
+    "Random Forest": {
+      "MAE": 0.0031318848911650716,
+      "RMSE": 0.0064138644573761274,
+      "R2": 0.9958652115941263
+    },
+    "SVR": {
+      "MAE": 0.03790088953672536,
+      "RMSE": 0.04393514816218967,
+      "R2": 0.8059838310513827
+    },
+    "Linear regression": {
+      "MAE": 3.0040185167178053e-16,
+      "RMSE": 3.577878804280381e-16,
+      "R2": 1.0
+    }
+  },
+  "setA_n_train_test": [
+    6851,
+    1713
+  ],
+  "original_kmeans_k4_silhouette": 0.36113507298175196,
+  "original_kmeans_k4_sizes": {
+    "0": 3637,
+    "1": 677,
+    "2": 3803,
+    "3": 447
+  },
+  "rows_invalid_share": 0,
+  "rows_duplicate": 0,
+  "rows_after_dropping_aggregates": 7880,
+  "analysis_rows": 878,
+  "analysis_economies": 77,
+  "analysis_rows_per_year": {
+    "2024": 878
+  },
+  "FII_desc": {
+    "count": 878.0,
+    "mean": 0.5166,
+    "std": 0.1481,
+    "min": 0.2041,
+    "25%": 0.4017,
+    "50%": 0.5133,
+    "75%": 0.6182,
+    "max": 0.9121
+  },
+  "FII_vs_PC1_abs_correlation": 0.99551595335096,
+  "PC1_explained_variance": 0.622911114106076,
+  "z_outliers_in_analysis_sample": 0,
+  "z_outliers_top_economies": {},
+  "z_outliers_original_imputed_data": 579,
+  "corr_complete_cases": {
+    "account_t_d": {
+      "account_t_d": 1.0,
+      "mobileaccount_t_d": 0.513,
+      "borrow_any_t_d": -0.045,
+      "dig_acc": 0.867,
+      "FII": 0.812
+    },
+    "mobileaccount_t_d": {
+      "account_t_d": 0.513,
+      "mobileaccount_t_d": 1.0,
+      "borrow_any_t_d": 0.402,
+      "dig_acc": 0.756,
+      "FII": 0.876
+    },
+    "borrow_any_t_d": {
+      "account_t_d": -0.045,
+      "mobileaccount_t_d": 0.402,
+      "borrow_any_t_d": 1.0,
+      "dig_acc": 0.16,
+      "FII": 0.399
+    },
+    "dig_acc": {
+      "account_t_d": 0.867,
+      "mobileaccount_t_d": 0.756,
+      "borrow_any_t_d": 0.16,
+      "dig_acc": 1.0,
+      "FII": 0.945
+    },
+    "FII": {
+      "account_t_d": 0.812,
+      "mobileaccount_t_d": 0.876,
+      "borrow_any_t_d": 0.399,
+      "dig_acc": 0.945,
+      "FII": 1.0
+    }
+  },
+  "search_space": {
+    "Random Forest": {
+      "m__max_depth": [
+        null,
+        10,
+        20
+      ],
+      "m__min_samples_leaf": [
+        1,
+        5,
+        10
+      ],
+      "m__max_features": [
+        "sqrt",
+        1.0
+      ],
+      "m__n_estimators": [
+        300
+      ]
+    },
+    "SVR": {
+      "m__C": [
+        0.1,
+        1,
+        10,
+        100
+      ],
+      "m__gamma": [
+        "scale",
+        0.01,
+        0.1
+      ],
+      "m__epsilon": [
+        0.01,
+        0.05
+      ]
+    }
+  },
+  "setBC_grouped_5fold": {
+    "Mean baseline": {
+      "pooled": {
+        "MAE": 0.1243527357262061,
+        "RMSE": 0.15146272421114373,
+        "R2": -0.04680336046529199
+      },
+      "fold_mean": {
+        "MAE": 0.12420502020775537,
+        "RMSE": 0.1498780773542757,
+        "R2": -0.15591250116365912
+      },
+      "fold_sd": {
+        "MAE": 0.019479056686545027,
+        "RMSE": 0.02338806200144428,
+        "R2": 0.21633818721128775
+      },
+      "ci95": {
+        "MAE": [
+          0.10995948416171622,
+          0.13896065088174453
+        ],
+        "RMSE": [
+          0.13418796919478804,
+          0.16903908781718063
+        ],
+        "R2": [
+          -0.1127327906742411,
+          -0.02547556799235524
+        ]
+      }
+    },
+    "Linear regression": {
+      "pooled": {
+        "MAE": 0.10815032561090365,
+        "RMSE": 0.13902889146549016,
+        "R2": 0.1180099200222785
+      },
+      "fold_mean": {
+        "MAE": 0.10799996760497321,
+        "RMSE": 0.1382083186618448,
+        "R2": 0.005713305113958312
+      },
+      "fold_sd": {
+        "MAE": 0.00840758774802909,
+        "RMSE": 0.014437265268958109,
+        "R2": 0.18350113075171143
+      },
+      "ci95": {
+        "MAE": [
+          0.09014963680071371,
+          0.12776910475278885
+        ],
+        "RMSE": [
+          0.11402055145705542,
+          0.16464385592175237
+        ],
+        "R2": [
+          -0.15792192888584303,
+          0.32851536822751326
+        ]
+      }
+    },
+    "Random Forest": {
+      "pooled": {
+        "MAE": 0.10844689951986537,
+        "RMSE": 0.13588961825102036,
+        "R2": 0.15739091422844176
+      },
+      "fold_mean": {
+        "MAE": 0.10834588691238829,
+        "RMSE": 0.13454750712508784,
+        "R2": 0.06758740199706192
+      },
+      "fold_sd": {
+        "MAE": 0.017008453244117427,
+        "RMSE": 0.020270150130737373,
+        "R2": 0.17272321137097066
+      },
+      "ci95": {
+        "MAE": [
+          0.09263168415217075,
+          0.12525384283837077
+        ],
+        "RMSE": [
+          0.11656353224627274,
+          0.1556682216784104
+        ],
+        "R2": [
+          0.011888830107013752,
+          0.26450895370354455
+        ]
+      }
+    },
+    "SVR": {
+      "pooled": {
+        "MAE": 0.11267238079875079,
+        "RMSE": 0.1434269939428894,
+        "R2": 0.06132473698637053
+      },
+      "fold_mean": {
+        "MAE": 0.11259718707914654,
+        "RMSE": 0.1425050693986048,
+        "R2": -0.05780488410870817
+      },
+      "fold_sd": {
+        "MAE": 0.01094622392046379,
+        "RMSE": 0.017114850534996253,
+        "R2": 0.21255849594057338
+      },
+      "ci95": {
+        "MAE": [
+          0.09491369505074768,
+          0.13336778109758243
+        ],
+        "RMSE": [
+          0.1198716596664162,
+          0.17025663957053405
+        ],
+        "R2": [
+          -0.2006161325460537,
+          0.25318166585314167
+        ]
+      }
+    }
+  },
+  "best_params_per_fold": {
+    "Mean baseline": [],
+    "Linear regression": [],
+    "Random Forest": [
+      {
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 5
+      },
+      {
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 10
+      },
+      {
+        "max_depth": 10,
+        "max_features": "sqrt",
+        "min_samples_leaf": 10
+      },
+      {
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 5
+      },
+      {
+        "max_depth": 10,
+        "max_features": "sqrt",
+        "min_samples_leaf": 10
+      }
+    ],
+    "SVR": [
+      {
+        "C": 1,
+        "epsilon": 0.05,
+        "gamma": 0.01
+      },
+      {
+        "C": 1,
+        "epsilon": 0.05,
+        "gamma": 0.01
+      },
+      {
+        "C": 0.1,
+        "epsilon": 0.05,
+        "gamma": 0.01
+      },
+      {
+        "C": 1,
+        "epsilon": 0.01,
+        "gamma": 0.01
+      },
+      {
+        "C": 0.1,
+        "epsilon": 0.01,
+        "gamma": 0.01
+      }
+    ]
+  },
+  "permutation_importance_rf": {
+    "group2": {
+      "mean": 0.01308,
+      "std": 0.0028
+    },
+    "regionwb24_hi": {
+      "mean": 0.01188,
+      "std": 0.00546
+    },
+    "incomegroupwb24": {
+      "mean": 0.00212,
+      "std": 0.00331
+    },
+    "group": {
+      "mean": 0.00174,
+      "std": 0.00056
+    },
+    "log_pop_adult": {
+      "mean": 0.00116,
+      "std": 0.00527
+    },
+    "year": {
+      "mean": -0.0,
+      "std": 0.0
+    }
+  },
+  "temporal": {
+    "skipped": true,
+    "reason": "complete-case sample contains only [2024]"
+  },
+  "robustness_rf_without_outliers": {
+    "MAE": 0.10987704869554185,
+    "RMSE": 0.1368999126440025,
+    "R2": 0.14481529954122063,
+    "n": 878,
+    "params": {
+      "max_depth": 10,
+      "max_features": "sqrt",
+      "min_samples_leaf": 10
+    }
+  },
+  "cluster_validation": {
+    "2": {
+      "inertia": 2015.3504,
+      "silhouette": 0.3564,
+      "davies_bouldin": 1.0862,
+      "bootstrap_ARI_mean": 0.9291,
+      "bootstrap_ARI_sd": 0.0447
+    },
+    "3": {
+      "inertia": 1545.2753,
+      "silhouette": 0.3257,
+      "davies_bouldin": 1.0852,
+      "bootstrap_ARI_mean": 0.8121,
+      "bootstrap_ARI_sd": 0.1936
+    },
+    "4": {
+      "inertia": 1248.9226,
+      "silhouette": 0.2964,
+      "davies_bouldin": 1.1418,
+      "bootstrap_ARI_mean": 0.6802,
+      "bootstrap_ARI_sd": 0.2314
+    },
+    "5": {
+      "inertia": 1004.4193,
+      "silhouette": 0.3165,
+      "davies_bouldin": 1.0148,
+      "bootstrap_ARI_mean": 0.8879,
+      "bootstrap_ARI_sd": 0.0508
+    },
+    "6": {
+      "inertia": 882.3891,
+      "silhouette": 0.3083,
+      "davies_bouldin": 1.0435,
+      "bootstrap_ARI_mean": 0.8706,
+      "bootstrap_ARI_sd": 0.0747
+    },
+    "7": {
+      "inertia": 799.465,
+      "silhouette": 0.2848,
+      "davies_bouldin": 1.0641,
+      "bootstrap_ARI_mean": NaN,
+      "bootstrap_ARI_sd": NaN
+    },
+    "8": {
+      "inertia": 728.3364,
+      "silhouette": 0.2953,
+      "davies_bouldin": 1.0586,
+      "bootstrap_ARI_mean": NaN,
+      "bootstrap_ARI_sd": NaN
+    },
+    "9": {
+      "inertia": 667.1883,
+      "silhouette": 0.297,
+      "davies_bouldin": 1.0322,
+      "bootstrap_ARI_mean": NaN,
+      "bootstrap_ARI_sd": NaN
+    },
+    "10": {
+      "inertia": 621.3536,
+      "silhouette": 0.2889,
+      "davies_bouldin": 1.0641,
+      "bootstrap_ARI_mean": NaN,
+      "bootstrap_ARI_sd": NaN
+    }
+  },
+  "best_k_by_silhouette": 2,
+  "clusters_k2": {
+    "profiles": {
+      "0": {
+        "account_t_d": 0.75,
+        "mobileaccount_t_d": 0.506,
+        "borrow_any_t_d": 0.654,
+        "dig_acc": 0.668,
+        "n_rows": 415,
+        "n_economies": 51
+      },
+      "1": {
+        "account_t_d": 0.474,
+        "mobileaccount_t_d": 0.216,
+        "borrow_any_t_d": 0.6,
+        "dig_acc": 0.318,
+        "n_rows": 463,
+        "n_economies": 67
+      }
+    },
+    "top_composition": {
+      "regionwb24_hi": {
+        "0": {
+          "Sub-Saharan Africa (excluding high income)": 0.583,
+          "Latin America & Caribbean (excluding high income)": 0.135,
+          "East Asia & Pacific (excluding high income)": 0.12
+        },
+        "1": {
+          "Sub-Saharan Africa (excluding high income)": 0.374,
+          "Latin America & Caribbean (excluding high income)": 0.222,
+          "East Asia & Pacific (excluding high income)": 0.117
+        }
+      },
+      "incomegroupwb24": {
+        "0": {
+          "Lower middle income": 0.41,
+          "Upper middle income": 0.373,
+          "Low income": 0.176
+        },
+        "1": {
+          "Lower middle income": 0.456,
+          "Upper middle income": 0.285,
+          "Low income": 0.24
+        }
+      },
+      "group": {
+        "0": {
+          "urbanicity": 0.171,
+          "gender": 0.159,
+          "age_cat": 0.149
+        },
+        "1": {
+          "laborforce": 0.16,
+          "education": 0.158,
+          "age_cat": 0.156
+        }
+      }
+    }
+  },
+  "clusters_k4": {
+    "profiles": {
+      "0": {
+        "account_t_d": 0.753,
+        "mobileaccount_t_d": 0.349,
+        "borrow_any_t_d": 0.551,
+        "dig_acc": 0.608,
+        "n_rows": 239,
+        "n_economies": 39
+      },
+      "1": {
+        "account_t_d": 0.413,
+        "mobileaccount_t_d": 0.266,
+        "borrow_any_t_d": 0.713,
+        "dig_acc": 0.31,
+        "n_rows": 250,
+        "n_economies": 33
+      },
+      "2": {
+        "account_t_d": 0.5,
+        "mobileaccount_t_d": 0.16,
+        "borrow_any_t_d": 0.483,
+        "dig_acc": 0.3,
+        "n_rows": 178,
+        "n_economies": 42
+      },
+      "3": {
+        "account_t_d": 0.75,
+        "mobileaccount_t_d": 0.625,
+        "borrow_any_t_d": 0.727,
+        "dig_acc": 0.704,
+        "n_rows": 211,
+        "n_economies": 34
+      }
+    },
+    "top_composition": {
+      "regionwb24_hi": {
+        "0": {
+          "Latin America & Caribbean (excluding high income)": 0.259,
+          "Sub-Saharan Africa (excluding high income)": 0.238,
+          "East Asia & Pacific (excluding high income)": 0.167
+        },
+        "1": {
+          "Sub-Saharan Africa (excluding high income)": 0.644,
+          "South Asia (excluding high income)": 0.152,
+          "Middle East & North Africa (excluding high income)": 0.108
+        },
+        "2": {
+          "Latin America & Caribbean (excluding high income)": 0.449,
+          "East Asia & Pacific (excluding high income)": 0.157,
+          "Sub-Saharan Africa (excluding high income)": 0.135
+        },
+        "3": {
+          "Sub-Saharan Africa (excluding high income)": 0.82,
+          "Latin America & Caribbean (excluding high income)": 0.071,
+          "East Asia & Pacific (excluding high income)": 0.066
+        }
+      },
+      "incomegroupwb24": {
+        "0": {
+          "Upper middle income": 0.611,
+          "Lower middle income": 0.289,
+          "High income": 0.092
+        },
+        "1": {
+          "Low income": 0.448,
+          "Lower middle income": 0.444,
+          "Upper middle income": 0.108
+        },
+        "2": {
+          "Lower middle income": 0.534,
+          "Upper middle income": 0.382,
+          "Low income": 0.062
+        },
+        "3": {
+          "Lower middle income": 0.502,
+          "Low income": 0.28,
+          "Upper middle income": 0.218
+        }
+      },
+      "group": {
+        "0": {
+          "gender": 0.176,
+          "age_cat": 0.172,
+          "urbanicity": 0.172
+        },
+        "1": {
+          "income": 0.16,
+          "laborforce": 0.16,
+          "urbanicity": 0.16
+        },
+        "2": {
+          "laborforce": 0.191,
+          "education": 0.169,
+          "income": 0.146
+        },
+        "3": {
+          "education": 0.171,
+          "laborforce": 0.161,
+          "gender": 0.152
+        }
+      }
+    }
+  }
+}
